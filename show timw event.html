@@ -1,0 +1,1297 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show time event</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+<style>
+    * {
+        margin: 0%;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .navbar1 {
+        background-color: rgb(202, 69, 113);
+        color: white;
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+        height: 35px;
+        width: 100%;
+    }
+
+    .contact {
+        background-color: rgb(206, 108, 141);
+        width: 280px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .email i:hover{
+        cursor: pointer;
+        color:#fade00;
+        transition: 0.5s;
+    }
+   
+    .header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 90px;
+        background-color: white;
+    }
+
+
+    .list-area ul {
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        list-style-type: none;
+        gap: 10px;
+        text-align: right;
+        margin-left: 90px;
+    }
+    
+
+    .list-area ul li a{
+        text-decoration: none;
+        color: black;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }    
+    .logo-area img{
+        width: 150px;
+        justify-content: left;
+        display: flex;
+        align-items: center;
+        margin-right: 30px;
+    }
+
+    .bgimage {
+        background-image: url(/images/page-bg.jpg);
+        width: 100%;
+        height: 200px;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .bgimage span{
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        margin-left: -780px;
+        margin-top: 90px;
+        font-size: medium;
+       
+    }
+    .bgimage p{
+        margin-top: -16px;
+        color: rgb(202, 69, 113);
+        font-size:medium;
+        
+    }
+  
+
+    .bgimage h1 {
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        padding: 50px;
+        font-family:'poppins', sans-serif;
+        font-size: 36px;
+        font-weight: 700;
+        margin-left: 50px;
+        
+    }
+    
+
+    .list-area ul li a:hover {
+        cursor: pointer;
+        color: rgb(202, 69, 113);
+        transition: 0.5s;
+    }
+
+    .organisersdetail {
+        width: 100%;
+        max-width: 1200px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+    }
+
+    .organisersdetail hr {
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+    }
+
+    .textdetail {
+        width: 100%;
+        max-width: 1200px;
+        padding: 22px;
+        height: auto;
+        /* border:2px solid black; */
+        margin: auto;
+    }
+
+    .textdetail p {
+        font-family: 'poppins', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 42px;
+        text-align: justify;
+    }
+    
+    .textdetail span {
+        font-weight: 800;
+        color: rgb(202, 69, 113);
+        font-style: italic;
+        text-decoration: underline;
+    }
+    .review{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        font-family: 'poppins', sans-serif;
+        padding: 30px;
+    }
+    .client{
+        width: 150px;
+        height: auto;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        text-align: center;
+    }
+ 
+   
+    .event{
+        width: 150px;
+        height: auto;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        text-align: center;
+    }
+    .year{
+        width: 150px;
+        height: auto;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        text-align: center;
+    }
+    .team{
+        width: 150px;
+        height: auto;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        text-align: center;
+    }
+    .emoji{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .emoji11{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+    }
+    .emoji11 i{
+        align-items: center;
+        margin-left: 9px;
+        margin-top: 12px;
+        color: rgb(230, 118, 155);
+    }
+    .emoji22{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+    }
+    .emoji22 i{
+        align-items: center;
+        margin-left: 9px;
+        margin-top: 12px;
+        color: rgb(230, 118, 155);
+    }
+    .emoji33{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+    }
+    .emoji33 i{
+        align-items: center;
+        margin-left: 9px;
+        margin-top: 12px;
+        color: rgb(230, 118, 155);
+    }
+    .emoji44{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+    }
+    .emoji44 i{
+        align-items: center;
+        margin-left: 9px;
+        margin-top: 12px;
+        color: rgb(230, 118, 155);
+    }
+    .call{
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        position: fixed;
+        bottom: 100px;
+        margin-left: 40px;
+        background-color: rgb(206, 83, 124);
+    }
+    .call:hover{
+        transform: translate(20px);
+        transition: transform 1s;
+    }
+    .call i{
+        margin-left: 13px;
+        margin-top: 15px;
+        color: white;
+        
+    }
+    .whatsapp{
+        height:50px;
+        width: 50px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        position: fixed;
+        bottom: 20px;
+        margin-left: 38px;
+        background-color: rgb(24, 212, 55);
+    }
+    .whatsapp:hover{
+        transform: translate(20px);
+        transition: transform 1s;
+    }
+    .whatsapp i{
+        margin-left: 13px;
+        margin-top: 15px;
+        color: white;
+    }
+    .arrow{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+        box-shadow: 0px 20px 10px 0px rgba(0, 0, 0, 0.432);
+        position: fixed;
+        bottom: 100px;
+        margin-left: 1270px;
+        background-color: rgb(206, 83, 124); 
+    }
+
+    .arrow i{
+        margin-left: 10px;
+        margin-top: 12px;
+        color: white;
+    }
+    .message{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        position: fixed;
+        bottom: 20px;
+        margin-left: 1260px;
+        background-color: rgb(206, 83, 124); 
+    }
+    .message:hover{
+        transform: translate(20px);
+        transition: transform 1s;
+    }
+    .message i{
+        margin-left: 17px;
+        margin-top: 20px;
+        color: white;
+    }
+    .rectangle{
+        width: 100%;
+        height: 600px;
+        background-color: rgb(184, 34, 126);
+        clip-path: polygon(0 15%, 100% 0%, 100% 85%, 0% 100%);
+        
+    }
+    .rectangle h1{
+        padding: 150px;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family:'poppins', sans-serif ;
+        margin-top: 10px;
+        margin-left: 200px;
+    }
+    .rectangle hr{
+        border: 1px solid rgb(255, 255, 255);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+        margin-left: 270px;
+    }
+    .rectangle span{
+        color: aliceblue;
+        font-family: 'poppins', sans-serif ;
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        line-height: 30px;
+        margin-bottom: 80px;
+        height: 80px;
+        width: 80%;
+        margin-left: 150px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    .tailor{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+    }
+    .tailor hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+    }
+    .program{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+    }
+    .righttext{
+        width: 30%;
+        height: 500px;
+        font-family: 'poppins', sans-serif;
+        line-height: 38px;
+        margin-right: 100px;
+        font-size: 20px;
+        font-weight: 500;
+        
+    }
+    .ticks{
+        display: flex;
+        align-items: center;
+    }
+    .seminar{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 250px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        margin: 20px;
+        text-align: left;
+   }
+   .tick1 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick1 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   
+   .Product{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 250px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 360px;
+        margin-left: 20px;
+   }
+   .tick2 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick2 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .tick3{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 250px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 120px;
+        margin-left: -269px;
+   }
+   .tick3 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick3 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .tick4{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 260px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: -30px;
+        margin-left: -250px;
+   }
+   .tick4 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick4 i:hover{
+        cursor: pointer;
+        color:rgb(184, 34, 126);
+        transition: 0.5s;
+   }
+   .conferences{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 252px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        margin: 20px;
+        text-align: left;
+        margin-bottom: 430px;
+        margin-left: 50px;
+   }
+   .tick5 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick5 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .tick6{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 252px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 272px;
+        margin-left: -270px;
+   }
+   .tick6 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick6 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .tick7{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 252px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: 120px;
+        margin-left: -252px;
+   }
+   .tick7 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick7 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .tick8{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 252px;
+        height: 50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        margin-bottom: -30px;
+        margin-left: -252px;
+   } 
+   .tick8 i{
+        color: rgb(197, 137, 157);
+        margin-left: 15px;
+   }
+   .tick8 i:hover{
+       cursor: pointer;
+       color:rgb(184, 34, 126);
+       transition: 0.5s;
+   }
+   .excperienced{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+   }
+   .excperienced hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+   }
+   .experiance-detail{
+        width: 100%;
+        max-width: 1200px;
+        padding: 22px;
+        height: auto;
+        /* border:2px solid black; */
+        margin: auto;
+   }
+   .experiance-detail p{
+        font-family: 'poppins', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 42px;
+        text-align: justify;
+   }
+   .experiance-detail span{
+        font-weight: 800;
+        color: rgb(202, 69, 113);
+        font-style: italic;
+        text-decoration: underline;
+   }
+   .photobg{
+        background-color: #F3F5FA;
+        width: 100%;
+        height: 900px;
+   }
+   .photobg-head{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+   }
+   .photobg-head hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+   }
+   .eventimg{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        overflow: hidden;
+   }
+   .eventimg img{
+        margin: 10px;
+        cursor: pointer;
+        transition: 400ms;
+        overflow: hidden;
+        display: block;
+        border: 2px solid #ff3d0036;
+        transition: .3s;
+        border-radius: 13px;
+        width: 350px;
+        height: 300px;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432)
+   }
+   .eventimg:hover img{
+        scale: 1.1;
+   }
+   .benifit{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+   }
+   .benifit hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+   }
+   .benifit-text{
+        width: 100%;
+        max-width: 1200px;
+        padding: 22px;
+        height: auto;
+        /* border:2px solid black; */
+        margin: auto;
+   }
+   .benifit-text p{
+        font-family: 'poppins', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 42px;
+        text-align: justify;
+   }
+   .benifit-text span{
+        font-weight: 800;
+        color: rgb(202, 69, 113);
+        font-style: italic;
+        text-decoration: underline;
+   }
+   .page-bg img{
+        border-radius: 10px;
+        width: 80%;
+        margin-left: 130px;
+   }
+   .page-bg h2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: rgb(155, 20, 20);
+        font-family: 'poppins', sans-serif;
+        font-size: xx-large;
+        font-weight: 600;
+   }
+   .planing{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+   }
+   .planing hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+   }
+   .planing-text p{
+        font-family: 'poppins', sans-serif;
+        font-size: 20px;
+        font-weight: 300;
+        line-height: 32px;
+        text-align: justify;
+        width: 100%;
+        max-width: 1200px;
+        padding: 22px;
+        height: auto;
+        margin: auto;
+   }
+   .event-service{
+        width: 100%;
+        max-width: 1500px;
+        margin: auto;
+        color: rgb(202, 69, 113);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 70px;
+        font-family: 'poppins', sans-serif;
+   }
+   .event-service hr{
+        border: 1px solid rgb(179, 49, 120);
+        width: 123px;
+        margin: auto;
+        margin-top: 12px;
+   }
+   .serviceimg{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        overflow: hidden;
+   }
+   .serviceimg img{
+        margin: 10px;
+        cursor: pointer;
+        transition: 400ms;
+        overflow: hidden;
+        display: block;
+        border: 2px solid #ff3d0036;
+        transition: .3s;
+        border-radius: 13px;
+        width: 350px;
+        height: 300px;
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432)
+   }
+   .question{
+        background-color: #F3F5FA;
+        width: 100%;
+        height: 520px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'poppins', sans-serif;
+   }
+   .question-box{
+    margin-left: 50px;
+   }
+   .rtext{
+        font-size: 20px;
+        margin-right: 50px;
+   }
+   
+   
+   .question-1{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 600px;
+        height:50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        align-items: center;
+        justify-content: left;
+        overflow: scroll;
+        margin-bottom: 30px;
+        border-radius: 15px;
+   }
+   .question-1 b:hover{
+        margin-top: 5px;
+        cursor: pointer;
+        color: rgb(202, 69, 113);
+   }
+   .question-2{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 600px;
+        height:50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        align-items: center;
+        justify-content: left;
+        overflow: scroll;
+        margin-top: 20px;
+        border-radius: 15px;
+   }
+   .question-2 b:hover{
+        margin-top: 5px;
+        cursor: pointer;
+        color: rgb(202, 69, 113);
+   }
+   .question-3{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 600px;
+        height:50px;
+        font-family: 'poppins', sans-serif;text-align: center;
+        align-items: center;
+        justify-content: left;
+        overflow: scroll;
+        margin-top: 30px;
+        border-radius: 15px;
+   }
+   .question-3 b:hover{
+        margin-top: 5px;
+        cursor: pointer;
+        color: rgb(202, 69, 113);
+   }
+   .question-4{
+        box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.432);
+        width: 600px;
+        height:50px;
+        font-family: 'poppins', sans-serif;
+        text-align: center;
+        align-items: center;
+        justify-content: left;
+        overflow: scroll;
+        margin-top: 30px;
+        border-radius: 15px;
+   }
+   .question-4 b:hover{
+        margin-top: 5px;
+        cursor: pointer;
+        color: rgb(202, 69, 113);
+   }
+   .reward{
+    width: 100%;
+    height: 350px;
+    background-color: rgb(184, 34, 126);
+   }
+   .reward-head{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: 'poppins', sans-serif;
+   }
+   .reward-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    line-height: 40px;
+    font-weight: 500;
+   }
+   .reward button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    background-color: rgb(184, 34, 126);
+    height: 60px;
+    width: 250px;
+    border-color: white;
+    border-radius: 10px;
+    margin-left: 550px;
+    line-height: 50px;
+   }
+   .subscribe{
+    width: 70%;
+    height: 300px;
+    background-color: rgb(184, 34, 126);
+    border-radius: 15px;
+    margin-left: 175px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+   }
+   .subscribe-head{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: 'poppins', sans-serif;
+   }
+   .form{
+    width: 400px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 200px;
+    gap: 40px;
+    font-family: 'poppins', sans-serif;
+   }
+   .footer{
+    width: 100%;
+    height: 500px;
+    background-color: #343434;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 50px;
+   }
+   .showtimeevent{
+    font-family: 'poppins', sans-serif;
+    width: 500px;
+   }
+   .ourservices{
+    font-family: 'poppins', sans-serif;
+   }
+   .bottom-bar{
+    background: #f18930;
+    text-align: center;
+    padding: 10px 0;
+   } 
+   .bottom-bar p{
+    color: #343434;
+    margin: 0;
+    font-size: 16px;
+    padding: 7px;
+   }
+   .bottom-bar span{
+    color: white;
+   }
+</style>
+
+<body>
+    <!--navbar 1-->
+    <div class="navbar1">
+        <div class="email" ><i class="fa-solid fa-envelope"></i>info@showtimeevent.com |
+            <!--icons--> 
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-pinterest"></i>
+        </div>
+        <!--right area navbar1-->
+        <div class="contact">
+            <i class="fa-solid fa-message"></i>
+            Call us: +91-9871009325,7048997969
+        </div>
+
+    </div>
+    <!--Header-->
+    <div class="header">
+        <div class="logo-area"><img src="images/show time.jpg" alt=""></div>
+        <div class="list-area">
+            <ul>
+                <li><a href="HOME">HOME</a></li>
+                <li><a href="ABOUT US">ABOUT US</a></li>
+                <li><a href="OUR SERVICES">OUR SERVICES</a></li>
+                <li><a href="ARTIST MENAGMENT">ARTIST MENAGMENT</a></li>
+                <li><a href="EVENT">EVENT</a></li>
+                <li><a href="WEDDIN">WEDDIN</a></li>
+                <li><a href="HOLYDAY CELEBRATION">HOLYDAY CELEBRATION</a></li>
+                <li><a href="BRANCHES">BRANCHES</a></li>
+                <li><a href="MEDIA">MEDIA</a></li>
+                <li><a href="BLOG">BLOG</a></li>
+                <li><a href="CONTACT US">CONTACT US</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="bgimage">
+        <h1>Top Event Menagement Companies in Banglore<span> <p>____</p>Home ~ Corporate Event Organizer</span></h1>
+         
+    </div>
+    <!--organisers detail-->
+   <div class="organisersdetail" data-aos="zoom-in">
+        <h1>CORPORATE EVENT PLANNERS & ORGANISERS IN BANGALORE <br>
+            <hr data-aos="fade-right">
+        </h1>
+    </div>
+    <div class="textdetail">
+        <p data-aos="zoom-in">If you want to make your <span>corporate event</span> successful, it is important to plan and organize it
+            smartly.
+            Corporate event planning usually requires professional expertise and sufficient time.
+            We are a team of experts who have professional experience and knowledge in event planning.
+            With better expertise, you can cover your success from corporate events to business meetings.
+            ShowTime Event comes with a dedicated team of experts who helps the corporation to create a sturdy
+            relationship with its employees and audiences.
+            We offer unique and wide ranges of services, which are backed with high-efficiency, satisfactory and
+            good-quality services.</p>
+
+    </div>
+    <!--reviews or details-->
+    <div class="emoji" data-aos="zoom-in">
+        <div class="emoji11"><i class="fa-solid fa-face-smile"></i></div>
+         <div class="emoji22"><i class="fa-solid fa-circle-check"></i></div>
+         <div class="emoji33"><i class="fa-solid fa-briefcase"></i></div>
+         <div class="emoji44"><i class="fa-solid fa-users-line"></i></div>
+    </div>
+    
+    <div class="review" data-aos="zoom-in">
+        <div class="client"><h1>5000</h1><br>Happy Client
+        <div class="emoji1"></div><i class="fa-solid fa-face-smile"></i></div>
+        <div class="event"><h1>5300</h1> <br>Events Done
+        <div class="emoji2"><i class="fa-solid fa-circle-check"></i></div></div>
+        <div class="year"><h1>15</h1><br>Years in business 
+        <div class="emoji3"><i class="fa-solid fa-briefcase"></i></div></div>
+        <div class="team"><h1>850</h1><br>Team Size 
+        <div class="emoji4"><i class="fa-solid fa-users-line"></i></div></div>
+        
+    </div>
+    <!--rectangular shape-->
+    <div class="rectangle" data-aos="zoom-out"> 
+        <h1>SPECIALTIES OF OUR EVENT ORGANIZERS <br>
+         <hr>
+        </h1> 
+            <span>Organizing an event is not a simple task because it involves tons of procedures.
+             It includes a complete understanding of your business, audiovisual, entertainment, presentations, marketing, breakout sessions, catering, fabrication and much more.
+             We are the professionals who are capable of handling every aspect related to corporate event organizing for better results.
+             The main aim of our services is to help our clients to effectively resonate with their audience and develop convenient schedules for catering staff and presenters.
+             We are a friendly corporate event organization specialist in selecting a perfect venue for your event.</span>
+        
+    </div>
+    <!--fix icons-->
+    <div class="call"><i class="fa-solid fa-phone-flip"></i></div> 
+    <div class="whatsapp"><i class="fa-solid fa-comment-dots"></i></div>
+    <div class="arrow" data-aos="zoom-in"><i class="fa-solid fa-arrow-up"></i></div>
+    <div class="message"><i class="fa-regular fa-comments"></i></div>
+    <!--slider img-->
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/img1.jpg" class="d-block w-100" alt="..." height="400px" >
+    </div>
+    <div class="carousel-item">
+      <img src="images/img2.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img3.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img4.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img5.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img6.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img7.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img8.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img9.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+    <div class="carousel-item">
+      <img src="images/img10.jpg" class="d-block w-100" alt="..." height="400px">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+ </div>
+    
+    </div>
+    <div class="tailor" data-aos="zoom-out">
+        <h1>TAILORED SOLUTIONS FOR VARIOUS KINDS OF CORPORATE EVENTS <br>
+            <hr> </h1>
+    </div>
+      <div class="program">
+          <div class="righttext" data-aos="zoom-in">
+            <p>We are capable to handle any type of corporate event planning with our excellent offerings.
+            Whether you are looking to organize a small or large-scale corporate event, we will make sure to do it effectively. <br>
+            As one of the <b>leading corporate event organisers in Delhi NCR, India,</b> we can handle various types of corporate events properly.
+            Some of those events are as follows. <br></p>       
+         </div>
+          <!--ticks-->
+          <div class="ticks" data-aos="zoom-out">
+
+            <div class="tick1">
+              <div class="seminar"><i class="fa-solid fa-square-check"></i><b>Seminars</b></div>
+              <div class="tick2">
+              <div class="Product"><i class="fa-solid fa-square-check"></i><b>Product Launch Events</b></div>
+              </div>
+            </div>
+            <div class="tick3"><i class="fa-solid fa-square-check"></i><b>Trade Shows</b></div>
+            <div class="tick4"><i class="fa-solid fa-square-check"></i><b>Award Distribution Functions</b></div>
+
+            <div class="tick5">
+               <div class="conferences"><i class="fa-solid fa-square-check"></i><b>Conferences</b></div>
+            </div> 
+            <div class="tick6"><i class="fa-solid fa-square-check"></i><b>Team Building Events</b></div>
+            <div class="tick7"><i class="fa-solid fa-square-check"></i><b>Corporate Dinner</b></div>
+            <div class="tick8"><i class="fa-solid fa-square-check"></i><b>YouTube Fan MeetUp</b></div>
+            
+         </div>
+      </div>
+      <div class="excperienced" data-aos="zoom-out">
+        <h1>APPROACH OUR EXPERIENCED TEAM OF EVENT ORGANIZERS<br>
+            <hr>
+        </h1>
+        </div>
+        <div class="experiance-detail" data-aos="zoom-in">
+           <p> We have a team of professional corporate event organizers who have a complete scope of knowledge required for organizing the events.
+            The professional knowledge lets us manage the overall spectrum of your corporate events. 
+            Regardless of your needs, we can come with the best range of event organizing packages that will perfectly suit all needs and requirements. 
+            It includes: Press conferences, Yearly company meetings, <span>Product Launch</span>, Business conferences,<span> Award ceremonies</span> etc.</p>
+        </div>
+        <!--photo-->
+        <div class="photobg">
+            <div class="photobg-head">
+                <h1 data-aos="zoom-in">OUR CELEBRATION WORK <br>
+               <hr>
+                </h1>
+            </div>
+            <div class="eventimg" data-aos="zoom-in">
+                <img src="images/event1.jpg" alt="">
+                <img src="images/event2.jpg" alt="">
+                <img src="images/event3.jpg" alt="">
+                <img src="images/event4.jpg" alt="">
+                <img src="images/event5.jpg" alt="">
+                <img src="images/event6.jpg" alt="">
+            </div>
+
+        </div>
+        <div class="benifit" data-aos="zoom-out">
+           <h1>BENEFITS OF HIRING OUR EVENT ORGANIZERS <br>
+            <hr>
+           </h1>
+        </div>
+        <div class="benifit-text" data-aos="zoom-in">
+           <p> Whether the <span>corporate event</span> is big or small, we can organize all kinds of events. 
+            The best part of our event organizers is that they are specializing in offering similar quality. 
+            Also, we continuously strive to be informed about the advanced technologies to bring creative events solutions to our clients. 
+            The precise knowledge and specialized efforts let us cover everything related to your corporate event. 
+            It ranges from event conceptualization to completion. It includes venue management, suppliers, technical support, multilingual hostesses, logistics and much more. 
+            We are dedicated to offering a motivating, unforgettable and unique experience to your guests.</p>
+        </div>
+        <div class="page-bg" data-aos="zoom-out"><img src="images/page-bg.jpg" alt="">
+            <div class="bg-text"><h2>Ignite the Spark of Event Success: Grab Your FREE 30-Minute Planning Session Now!</h2></div>
+        </div>
+        <div class="planing" data-aos="zoom-out">
+            <h1>WE ARE ADEPT WITH PLANNING AND COORDINATION <br>
+             <hr>
+            </h1>
+        </div>
+        <div class="planing-text" data-aos="zoom-in">
+              <p>Our corporate event managers are well adept at managing crowds irrespective of the numbers. 
+                 So whether it is a small crowd or a huge one, we will ensure no confusion and everything is handled professionally. <br> <br>
+                 Thus, with us, you need not bother about implementing the services and enjoy the event participating with guests, entertainment, and relishing delicious food served by the best caterers. 
+                 Moreover, based on your list of requirements, we would keep a continuous tab and coordinate with others to oversee nothing is mismanaged or lagging. <br> <br>
+                 If you are looking for a successful corporate event that can turn into a bonanza for your business and your guests' enjoyment, do not forget to hire ShowTime Event as your corporate event organisers in Delhi for all corporate party events.</p>
+        </div>
+        <div class="event-service" data-aos="zoom-in">
+            <h1>OUR EVENT SERVICES <br>
+             <hr>
+            </h1>
+        </div>
+        <div class="serviceimg" data-aos="zoom-in">
+              <img src="images/service1.jpg" alt="">
+              <img src="images/service2.jpg" alt="">
+              <img src="images/service3.jpg" alt="">
+              <img src="images/service4.jpg" alt="">
+              <img src="images/service5.jpg" alt="">
+              <img src="images/service6.jpg" alt="">
+        </div>
+        <!--ask question-->
+        <div class="question" data-aos="fade-left">
+            <div class="rtext" data-aos="zoom-out">
+                <h1>Frequently <br>Asked <br><b>Questions</b></h1> <br>
+                Discover essential information about our <br>
+                corporate event services through our <br>comprehensive FAQ section.
+            </div>
+          <div class="question-box" data-aos="zoom-in">
+                <div class="question-1"><b>What types of events do you specialize in?</b> <br> <br>
+            We specialize in planning and organizing a wide range of events, including corporate events, conferences, exhibitions, fashion shows, college events, and YouTube fan meetups. 
+            Our expertise extends across various industries and event types, allowing us to deliver exceptional experiences tailored to your specific event requirements.</div>
+            <div class="question-2"><b>How involved will I be in the event planning process?</b> <br><br>
+            We believe in collaboration and transparency, which is why we value your input throughout the entire event planning process. 
+            Our team will work closely with you to understand your vision, goals, and preferences, ensuring that we create an event that aligns with your company's values and objectives.</div>
+            <div class="question-3"><b>Can you handle both small and large-scale corporate events?</b> <br><br>
+             Absolutely! Whether you're planning an intimate gathering for a small group or a large-scale conference with hundreds of attendees, our team has the expertise and resources to handle events of any size. 
+             We have successfully organized events of various scales, ensuring a seamless and memorable experience for all participants. </div>
+             <div class="question-4"><b>What sets your corporate event services apart from others?</b> <br><br>
+             Our corporate event services stand out due to our track record of success and experience working with renowned brands like Physics Wallah, Shobhit Nirwan, Vibrant Viva, and Allen. 
+             Our proven expertise in delivering exceptional events for these prominent companies sets us apart and ensures that your event receives the highest level of professionalism, creativity, and attention to detail.</div>
+            </div>
+            
+          </div>
+            
+        </div>
+        <!--free session reward-->
+        <div class="reward"> <br> <br><br><br><br>
+             <div class="reward-head">
+                <h1>Claim Your Free 30-Minute Event Planning Session Today!</h1> 
+             </div> <br>
+                      <div class="reward-text">
+                       Experience event excellence with our exclusive offer: 
+                       a complimentary 30-minute planning session with our expert team. <br>
+                       Unleash your event's potential and discuss your vision with us today!
+                       </div> <br> <br>
+                       <button>Claim Your FREE Session Now!</button>
+             
+        </div>
+        <!--form-->
+        <div class="subscribe" data-aos="fade-right">
+            <div class="subscribe-head" data-aos="zoom-out"> <br> <br><br>
+                <h1>Subscribe to Our Newsletter</h1> <br> <br>
+                    Stay updated with the latest events, exclusive offers, and behind-the-scenes insights from ShowtimeEvent.com!
+            </div>
+            <div class="form" data-aos="zoom-in">
+                <div class="form-name"><input type="name" placeholder="Name*" required></div>
+                <div class="form-email"><input type="email" placeholder="Email*" required></div>
+                <div class="form-button"><button>Submit</button></div>
+
+            </div>
+        </div>
+        <div class="footer"> 
+            <div class="showtimeevent">
+                <h3>About ShowTime Event</h3> <br><br>
+                <p>We are providing world class services in this field from a long time. 
+                    We are currently active in the areas of Delhi, Gurgaon, Noida, and Faridabad. 
+                    Showtime Events is known for quick and reliable services in all types of events organization like parties, weddings, corporate events etc. <br><br>
+                   We are committed to serving you as per your style, budget, and requirements. We plan everything according to the type of event or program.</p>
+            </div>
+            <div class="ourservices">
+                <h3>Our Services</h3> <br><br>
+                 <p>>> Road Show <br>
+                    >> Product Launch <br>
+                    >> Dealer/Retailer meet <br>
+                    >> Annual Day Events <br>
+                    >> Award Night <br>
+                    >> Sound & Light <br>
+                    >> Team Building Activities <br>
+                    >> Family Day Events <br>
+                    >> Theme Party <br>
+                    >> ATL & BTL activities <br></p>
+            </div>
+            <div class="ourservices"> <br><br><br>
+                <p>>> Brand Promotion <br>
+                   >> Games & Activities <br>
+                   >> Artist management <br>
+                   >> Celebrity Management <br>
+                   >> Entertainment <br>
+                   >> Stage & Fabrication <br>
+                   >> Rentals <br>
+                   >> Manpower <br>
+                   >> Mall Activities <br>
+                   >> Corporate Gifting <br></p>
+            </div>
+            <div class="Support Team">
+                <h3>Support Team</h3> <br><br>
+                <h2><b>+91-9871009325</b></h2> <br> <br>
+                 A-50 & 51, 3rd floor, Prem Nagar, <br> Uttam Nagar, Delhi-110059
+            </div>
+           
+        </div>
+       
+            <div class="bottom-bar">
+                <p>&copy; Copyright 2023-2024 <span>Show Time Event</span> Powered by <span>Birthday Organizers</span></p>
+            </div>
+        
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset:140,
+            duration:1000,
+        });
+    </script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"></script>
+</body>
+
+
+</html>
